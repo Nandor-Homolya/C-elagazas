@@ -17,6 +17,19 @@ namespace C_elagazasok
                 Console.WriteLine("Páros");
             else
                 Console.WriteLine("Páratlan");
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+            Console.WriteLine("Adj meg egy számot: ");
+            int szam2 = int.Parse(Console.ReadLine());
+            if (szam2 == 0)
+                Console.WriteLine("Nulla");
+            else if (szam2 % 2 == 0)
+                Console.WriteLine("Páros");
+            else
+                Console.WriteLine("Páratlan");
+
+
+
         }
     }
 }
