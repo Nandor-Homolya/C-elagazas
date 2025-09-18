@@ -99,6 +99,14 @@ namespace C_elagazasok
 
             Console.WriteLine("|----------------------------------------------------------------------->");
 
+            Console.WriteLine("Adj meg egy karaktert");
+            char karakter = char.Parse(Console.ReadLine());
+            if (char karakter = int.Parse(karakter)
+                    Console.WriteLine("Szám");
+            else 
+                { Console.WriteLine("Karakter");
+
+
 
 
 
