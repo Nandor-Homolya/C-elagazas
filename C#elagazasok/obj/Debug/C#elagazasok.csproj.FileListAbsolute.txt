@@ -1,0 +1,7 @@
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\bin\Debug\C#elagazasok.exe.config
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\bin\Debug\C#elagazasok.exe
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\bin\Debug\C#elagazasok.pdb
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\obj\Debug\C#elagazasok.csproj.AssemblyReference.cache
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\obj\Debug\C#elagazasok.csproj.CoreCompileInputs.cache
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\obj\Debug\C#elagazasok.exe
+C:\Users\homolyan\source\repos\C#elagazasok\C#elagazasok\obj\Debug\C#elagazasok.pdb
