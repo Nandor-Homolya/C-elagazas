@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Diagnostics.Eventing.Reader;
 using System.Linq;
 using System.Text;
@@ -11,6 +12,7 @@ namespace C_elagazasok
     {
         static void Main(string[] args)
         {
+            
             Console.Write("Adj meg egy számot: ");
             int szam = int.Parse(Console.ReadLine());
             if (szam % 2 == 0 )
@@ -101,13 +103,34 @@ namespace C_elagazasok
 
             Console.WriteLine("Adj meg egy karaktert");
             char karakter = char.Parse(Console.ReadLine());
-            if (char karakter = int.Parse(karakter)
-                    Console.WriteLine("Szám");
+
+            if (karakter >= '0' && karakter <= '9')
+                Console.WriteLine("Szám");
+            else
+                Console.WriteLine("Karakter");
+
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+            Console.Write("Add meg a jelszót: ");
+            string jelszo = Console.ReadLine();
+            if (jelszo == "titok123")
+                Console.WriteLine("Helyes jelszó");
+            else
+                Console.WriteLine("Helytelen jelszó");
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+            
+            Console.WriteLine("Adj meg 3 számot");
+            int szamE = int.Parse(Console.ReadLine());
+            int szamM = int.Parse(Console.ReadLine());
+            int szamH = int.Parse(Console.ReadLine());
+            if (szamE > szamM && szamE > szamH)
+                Console.WriteLine("Az első a legnagyobb");
+            else if (szamM > szamE && szamM > szamH)
+                Console.WriteLine("Az második a legnagyobb");
             else 
-                { Console.WriteLine("Karakter");
-
-
-
+                Console.WriteLine("A harmadik a legnagyobb");
 
 
 
