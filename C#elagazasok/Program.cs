@@ -30,23 +30,83 @@ namespace C_elagazasok
 
             Console.WriteLine("|----------------------------------------------------------------------->");
 
-            Console.WriteLine("Add meg a hónap számát: ");
+            Console.Write("Add meg a hónap számát: ");
             int szama = int.Parse(Console.ReadLine());
-            string month = " ";
-            if (szama == 1) Console.WriteLine(month = "January");
-            else if (szama == 2) Console.WriteLine(month = "February");
-            else if (szama == 3) Console.WriteLine(month = "March");
-            else if (szama == 4) Console.WriteLine(month = "April");
-            else if (szama == 5) Console.WriteLine(month = "May");
-            else if (szama == 6) Console.WriteLine(month = "June");
-            else if (szama == 7) Console.WriteLine(month = "July");
-            else if (szama == 8) Console.WriteLine(month = "August");
-            else if (szama == 9) Console.WriteLine(month = "September");
-            else if (szama == 10) Console.WriteLine(month = "October");
-            else if (szama == 11) Console.WriteLine(month = "November");
-            else if (szama == 12) Console.WriteLine(month = "December");
+            if (szama == 1) Console.WriteLine("January");
+            else if (szama == 2) Console.WriteLine("February");
+            else if (szama == 3) Console.WriteLine("March");
+            else if (szama == 4) Console.WriteLine("April");
+            else if (szama == 5) Console.WriteLine("May");
+            else if (szama == 6) Console.WriteLine("June");
+            else if (szama == 7) Console.WriteLine("July");
+            else if (szama == 8) Console.WriteLine( "August");
+            else if (szama == 9) Console.WriteLine("September");
+            else if (szama == 10) Console.WriteLine("October");
+            else if (szama == 11) Console.WriteLine("November");
+            else if (szama == 12) Console.WriteLine("December");
             else
                 Console.WriteLine("Error");
+
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+
+            Console.Write("Hány éves vagy? ");
+            int kor = int.Parse(Console.ReadLine());
+            if (kor <= 17)
+                Console.WriteLine("Nem szavazhat");
+            else Console.WriteLine("Szavazhat");
+
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+            Console.Write("Add meg a jegyet: ");
+            int jegy = int.Parse(Console.ReadLine());
+            if (jegy < 6 && jegy >= 1)
+                if (jegy == 1 || jegy == 2)
+                    Console.WriteLine("Elégtelen");
+                else if (jegy == 3)
+                    Console.WriteLine("Elégséges");
+                else if (jegy == 4) 
+                    Console.WriteLine("Jó");
+                else if (jegy == 5) 
+                    Console.WriteLine("Jeles");
+           else
+                Console.WriteLine("Helytelen szám");
+
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+
+
+            int kitalalando = 32;
+            Console.Write("Találd ki a számot: ");
+            int kitalal = int.Parse(Console.ReadLine());
+            if (kitalal < kitalalando)
+                Console.WriteLine("A szám nagyobb");
+            else if (kitalal > kitalalando)
+                Console.WriteLine("A szám kisebb");
+            else
+                Console.WriteLine("Kitaláltad");
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+            Console.Write("Adj meg egy számot ");
+            int parose = int.Parse(Console.ReadLine());
+            if (parose % 2 == 0 && parose >= 0)
+                Console.WriteLine("Igaz");
+            else Console.WriteLine("Hamis");
+
+            Console.WriteLine("|----------------------------------------------------------------------->");
+
+
+
+
+
+
+
+
+
 
         }
     }
